@@ -4,7 +4,7 @@
   "upload_type": "software",
   "license": "BSD-3-Clause",
   "access_right": "open",
-  "description": "An open, reproducible tutorial suite of eighty Jupyter notebooks that couples GPlately plate-tectonic reconstructions with pyGMT publication-quality maps, charts, and scientific plots. The suite is organised into eleven thematic clusters -- foundational paleo-Earth cartography; plate kinematics and tectonics; plate-model quality-control diagnostics; zircon-based tectonic-setting analyses; mantle dynamics and dynamic topography; paleomagnetism; paleo-geography, paleo-topography and thermochronology; sedimentary-basin architecture; paleo-biogeography; paleoclimate; and reconstruction-driven exploration for Earth resources -- and progresses within each cluster from an introductory single-concept example to a research-grade workflow. The suite executes on a laptop, ships with executed outputs preserved for instant visual feedback on GitHub, and is accompanied by per-notebook learning objectives, references, and an \"Extend this\" section. Twenty-three of the eighty notebooks additionally depend on a large companion data archive distributed separately via Zenodo.",
+  "description": "An open, reproducible tutorial suite of eighty Jupyter notebooks that couples GPlately plate-tectonic reconstructions with pyGMT publication-quality maps, charts, and scientific plots. The suite is organised into eleven thematic clusters -- foundational paleo-Earth cartography; plate kinematics and tectonics; plate-model quality-control diagnostics; zircon-based tectonic-setting analyses; mantle dynamics and dynamic topography; paleomagnetism; paleo-geography, paleo-topography and thermochronology; sedimentary-basin architecture; paleo-biogeography; paleoclimate; and reconstruction-driven exploration for Earth resources -- and progresses within each cluster from an introductory single-concept example to a research-grade workflow. The suite executes on a laptop, ships with executed outputs preserved for instant visual feedback on GitHub, and is accompanied by per-notebook learning objectives, references, and an \"Extend this\" section. Twenty-three of the eighty notebooks additionally depend on a large companion data archive distributed separately via Zenodo. The suite is described in: Müller, R. D., Williams, S. E., Leonard, J., Merdith, A., Boone, S. C., Zhou, J., et al. (2026). Extending pyGMT into deep time with GPlately. Geochemistry, Geophysics, Geosystems, 27(12), e2026GC013377. https://doi.org/10.1029/2026GC013377",
   "keywords": [
     "plate tectonics",
     "paleogeography",
@@ -134,6 +134,12 @@
     }
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.1029/2026GC013377",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
     {
       "identifier": "10.5281/zenodo.23992244",
       "relation": "isSupplementedBy",

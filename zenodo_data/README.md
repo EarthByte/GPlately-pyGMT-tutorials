@@ -7,6 +7,13 @@ this README) — download it from Zenodo instead:
 
 **Zenodo DOI: [10.5281/zenodo.23992244](https://doi.org/10.5281/zenodo.23992244)** (version 1.1)
 
+The tutorial suite and this archive are described in the companion paper:
+
+> Müller, R. D., Williams, S. E., Leonard, J., Merdith, A., Boone, S. C., Zhou, J., et al. (2026). Extending pyGMT into deep time with GPlately. *Geochemistry, Geophysics, Geosystems*, 27(12), e2026GC013377. https://doi.org/10.1029/2026GC013377
+
+Please cite the paper, and the original source of each dataset listed under
+[Dataset details](#dataset-details) below.
+
 ## How to use this archive
 
 Download the file(s) you need (see the table below — most notebooks only

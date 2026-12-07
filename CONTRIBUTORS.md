@@ -2,7 +2,8 @@
 
 This repository is developed and maintained by the EarthByte Group at the
 University of Sydney together with the co-authors of the accompanying paper,
-*Extending pyGMT into Deep Time with GPlately* (Müller et al., in review; see
+*Extending pyGMT into Deep Time with GPlately* (Müller et al., 2026, *Geochemistry, Geophysics, Geosystems*,
+[doi:10.1029/2026GC013377](https://doi.org/10.1029/2026GC013377); see
 [`CITATION.cff`](CITATION.cff)). Most contributions to the notebook suite —
 methodology, worked examples, review, and the underlying plate models,
 datasets and software (GPlately, pyGMT, PlateTectonicTools) — come from this

@@ -57,7 +57,7 @@ A02 reconstructs points through the GPlates Web Service, so it also works on a l
 
 ## After the course
 
-The suite has 80 notebooks in 11 themes; the full list is in [Notebooks/README.md](../Notebooks/README.md). The companion paper is Müller et al., *Extending pyGMT into Deep Time with GPlately*, Geochemistry, Geophysics, Geosystems (2026). To cite the version of the suite you used, use the DOI on the [front page](../README.md) of this repository.
+The suite has 80 notebooks in 11 themes; the full list is in [Notebooks/README.md](../Notebooks/README.md). The companion paper is Müller et al., *Extending pyGMT into Deep Time with GPlately*, *Geochemistry, Geophysics, Geosystems* 27(12), e2026GC013377 (2026), open access at [doi.org/10.1029/2026GC013377](https://doi.org/10.1029/2026GC013377). To cite the version of the suite you used, use the DOI on the [front page](../README.md) of this repository.
 
 ## Course materials in this folder
 

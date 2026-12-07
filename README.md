@@ -29,8 +29,10 @@ notebook's first markdown cell names its cluster and runs you through what it
 produces.
 
 This suite is the companion repository to *Extending pyGMT into Deep Time
-with GPlately* (Müller et al.), currently in review at *Geochemistry,
-Geophysics, Geosystems* (G3).
+with GPlately* (Müller et al., 2026), published open access in *Geochemistry,
+Geophysics, Geosystems* (G3):
+[doi.org/10.1029/2026GC013377](https://doi.org/10.1029/2026GC013377). See
+[How to cite](#how-to-cite) below.
 
 **Live repository versus archived snapshot.** This GitHub repository is the
 living version of the suite and will keep changing (new notebooks, fixes,
@@ -147,6 +149,21 @@ in-preparation workflows are explicitly welcome — the contributor goes in a
 `*Contributed by:*` provenance line in the notebook header. See **Attribution**
 below for the full, current list of notebooks built on a co-author's own
 published methodology or dataset.
+
+## How to cite
+
+If you use the notebooks, please cite the paper:
+
+> Müller, R. D., Williams, S. E., Leonard, J., Merdith, A., Boone, S. C., Zhou, J., et al. (2026). Extending pyGMT into deep time with GPlately. *Geochemistry, Geophysics, Geosystems*, 27(12), e2026GC013377. https://doi.org/10.1029/2026GC013377
+
+To refer to the exact version of the suite described in the paper, also cite
+the Zenodo snapshot: Müller, R. D., et al. (2026). *Extending pyGMT into Deep
+Time via GPlately* (v1.1.5). Zenodo.
+[10.5281/zenodo.24149239](https://doi.org/10.5281/zenodo.24149239). The large
+datasets are archived separately at
+[10.5281/zenodo.23992244](https://doi.org/10.5281/zenodo.23992244). GitHub's
+"Cite this repository" button reads the same information from
+[`CITATION.cff`](CITATION.cff).
 
 ## License
 

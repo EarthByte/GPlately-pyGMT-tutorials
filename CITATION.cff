@@ -121,9 +121,111 @@ authors:
   - family-names: Cannon
     given-names: "John"
     affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+preferred-citation:
+  type: article
+  title: "Extending pyGMT into deep time with GPlately"
+  journal: "Geochemistry, Geophysics, Geosystems"
+  volume: 27
+  issue: 12
+  start: e2026GC013377
+  year: 2026
+  month: 12
+  publisher:
+    name: "American Geophysical Union"
+  doi: "10.1029/2026GC013377"
+  url: "https://doi.org/10.1029/2026GC013377"
+  license: CC-BY-4.0
+  authors:
+    - family-names: Müller
+      given-names: "R. Dietmar"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Williams
+      given-names: "Simon E."
+      affiliation: "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, TAS 7001, Australia"
+    - family-names: Leonard
+      given-names: "Jonathon"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Merdith
+      given-names: "Andrew"
+      affiliation: "Department of Earth Sciences, Adelaide University, SA 5005, Australia"
+    - family-names: Boone
+      given-names: "Samuel C."
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Zhou
+      given-names: "Jianping"
+      affiliation: "Frontiers Science Center for Deep Ocean Multispheres and Earth System, Key Lab of Submarine Geosciences and Prospecting Techniques (MOE), College of Marine Geosciences, Ocean University of China, Qingdao, China; Laoshan Laboratory, Laboratory for Marine Mineral Resources, Qingdao Marine Science and Technology Center, Qingdao, China"
+    - family-names: Mather
+      given-names: "Ben R."
+      affiliation: "School of Geography, Earth and Atmospheric Sciences, The University of Melbourne, VIC 3010, Australia"
+    - family-names: Farahbakhsh
+      given-names: "Ehsan"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Heine
+      given-names: "Christian"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Brune
+      given-names: "Sascha"
+      affiliation: "GFZ Helmholtz Centre for Geosciences, Potsdam, Germany"
+    - family-names: Flament
+      given-names: "Nicolas"
+      affiliation: "Environmental Futures, School of Science, University of Wollongong, Northfields Avenue, NSW 2522, Australia"
+    - family-names: Dhungana
+      given-names: "Santosh"
+      affiliation: "Environmental Futures, School of Science, University of Wollongong, Northfields Avenue, NSW 2522, Australia"
+    - family-names: Fichtner
+      given-names: "Andreas"
+      affiliation: "Department of Earth and Planetary Sciences, ETH Zürich, 8092 Zürich, Switzerland"
+    - family-names: Quinn
+      given-names: "Daven"
+      affiliation: "Department of Geoscience, University of Wisconsin-Madison, Madison, WI 53706, USA"
+    - family-names: Peters
+      given-names: "Shanan E."
+      affiliation: "Department of Geoscience, University of Wisconsin-Madison, Madison, WI 53706, USA"
+    - family-names: Kocsis
+      given-names: "Ádám T."
+      affiliation: "GeoZentrum Nordbayern, Friedrich-Alexander-Universität Erlangen-Nürnberg, 91054 Erlangen, Germany"
+    - family-names: Xu
+      given-names: "Zhen"
+      affiliation: "School of Earth and Environment, University of Leeds, Leeds LS2 9JT, United Kingdom"
+    - family-names: Mills
+      given-names: "Benjamin J.W."
+      affiliation: "School of Earth and Environment, University of Leeds, Leeds LS2 9JT, United Kingdom"
+    - family-names: Singh
+      given-names: "Utpal"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia; Geonome, Sydney, NSW, Australia"
+    - family-names: Singh
+      given-names: "Satyam"
+      affiliation: "Geonome, Sydney, NSW, Australia"
+    - family-names: Shirmard
+      given-names: "Hojat"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Jian
+      given-names: "Dongchuan"
+      affiliation: "State Key Laboratory of Continental Evolution and Early Life, NWU-HKU Joint Center of Earth and Planetary Sciences, Department of Geology, Northwest University, Xi'an, China"
+    - family-names: Vaes
+      given-names: "Bram"
+      affiliation: "Aix Marseille University, CNRS, IRD, INRAE, CEREGE, Aix-en-Provence, France"
+    - family-names: Davies
+      given-names: "D. Rhodri"
+      affiliation: "Research School of Earth Sciences, Australian National University, Canberra, ACT 2601, Australia"
+    - family-names: Ghelichkhan
+      given-names: "Sia"
+      affiliation: "Research School of Earth Sciences, Australian National University, Canberra, ACT 2601, Australia"
+    - family-names: Wright
+      given-names: "Nicky M."
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Qin
+      given-names: "Xiaodong"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
+    - family-names: Cannon
+      given-names: "John"
+      affiliation: "EarthByte Group, School of Geosciences, The University of Sydney, NSW 2006, Australia"
 references:
-  - type: dataset
+  - type: data
     title: "GPlately-pyGMT tutorial suite: companion data archive, v1.1"
+    authors:
+      - family-names: Müller
+        given-names: "R. Dietmar"
     doi: "10.5281/zenodo.23992244"
     url: "https://zenodo.org/records/23992244"
 doi: 10.5281/zenodo.24149239
